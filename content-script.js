@@ -2,13 +2,12 @@
     const form = document.getElementById('nav-search-bar-form');
     if (!form) return;
 
-    // Add hidden input if it doesn't exist
-    if (!form.querySelector('input[name="emi"]')) {
-        const emiInput = document.createElement('input');
-        emiInput.type = 'hidden';
-        emiInput.name = 'emi';
-        emiInput.value = 'ATVPDKIKX0DER';
-        form.appendChild(emiInput);
-        console.log('Added sold-by-Amazon filter to search form');
+    if (!form.querySelector('input[name="rh"]')) {
+        const input = document.createElement('input');
+        input.type = 'hidden';
+        input.name = 'rh';
+        input.value = 'p_6:ATVPDKIKX0DER';
+        form.appendChild(input);
+        console.log('Added sold-by-Amazon filter');
     }
 })();
