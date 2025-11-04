@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Amazon Sold By Amazon Only",
+  "version": "1.0",
+  "description": "Automatically filters Amazon search results to only show items sold by Amazon.",
+  "content_scripts": [
+    {
+      "matches": ["*://www.amazon.com/*"],
+      "js": ["content-script.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
